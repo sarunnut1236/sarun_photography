@@ -20,6 +20,98 @@ export type PortraitAlbum = {
 
 export const portraitAlbums: PortraitAlbum[] = [
   {
+    id: "chudthai",
+    title: { en: "Chud Thai with Gown", th: "ชุดไทยกับครุย" },
+    seoDescription: {
+      en: 'Recently "Chud Thai" has become intangible cultural heritage by UNESCO, so this time we match Chud Thai with graduation gown',
+      th: "ชุดไทยเพิ่งได้รับการประกาศให้เป็นมรดกโลกจาก UNESCO ฉะนั้นเราถึงมิกซ์แอนด์แมทช์ชุดไทยเข้ากับชุดกาวน์",
+    },
+    photos: [
+      {
+        id: "chudthai1",
+        src: "https://res.cloudinary.com/dkjleico2/image/upload/v1796829227/BJ_and_Ly_%E0%B8%96%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%99%E0%B8%AD%E0%B8%81%E0%B8%A3%E0%B8%AD%E0%B8%9A_486_xtjsun.jpg",
+        alt: { en: "Chud Thai with Gown", th: "ชุดไทยกับครุย" },
+        description: { en: "Chud Thai with Gown", th: "ชุดไทยกับครุย" },
+      },
+      {
+        id: "chudthai2",
+        src: "https://res.cloudinary.com/dkjleico2/image/upload/v1796829228/BJ_and_Ly_%E0%B8%96%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%99%E0%B8%AD%E0%B8%81%E0%B8%A3%E0%B8%AD%E0%B8%9A_458_neduuf.jpg",
+        alt: { en: "Chud Thai with Gown", th: "ชุดไทยกับครุย" },
+        description: { en: "Chud Thai with Gown", th: "ชุดไทยกับครุย" },
+      },
+      {
+        id: "chudthai3",
+        src: "https://res.cloudinary.com/dkjleico2/image/upload/v1796829153/BJ_and_Ly_%E0%B8%96%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%99%E0%B8%AD%E0%B8%81%E0%B8%A3%E0%B8%AD%E0%B8%9A_206_lj10b9.jpg",
+        alt: { en: "Chud Thai with Gown", th: "ชุดไทยกับครุย" },
+        description: { en: "Chud Thai with Gown", th: "ชุดไทยกับครุย" },
+      },
+      {
+        id: "chudthai4",
+        src: "https://res.cloudinary.com/dkjleico2/image/upload/v1796829166/BJ_and_Ly_%E0%B8%96%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%99%E0%B8%AD%E0%B8%81%E0%B8%A3%E0%B8%AD%E0%B8%9A_197_nsfe4j.jpg",
+        alt: { en: "Chud Thai with Gown", th: "ชุดไทยกับครุย" },
+        description: { en: "Chud Thai with Gown", th: "ชุดไทยกับครุย" },
+      },
+      {
+        id: "chudthai5",
+        src: "https://res.cloudinary.com/dkjleico2/image/upload/v1796829201/BJ_and_Ly_%E0%B8%96%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%99%E0%B8%AD%E0%B8%81%E0%B8%A3%E0%B8%AD%E0%B8%9A_422_rcpjbr.jpg",
+        alt: { en: "Chud Thai with Gown", th: "ชุดไทยกับครุย" },
+        description: { en: "Chud Thai with Gown", th: "ชุดไทยกับครุย" },
+      },
+      {
+        id: "chudthai6",
+        src: "https://res.cloudinary.com/dkjleico2/image/upload/v1796829202/BJ_and_Ly_%E0%B8%96%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%99%E0%B8%AD%E0%B8%81%E0%B8%A3%E0%B8%AD%E0%B8%9A_435_e4term.jpg",
+        alt: { en: "Chud Thai with Gown", th: "ชุดไทยกับครุย" },
+        description: { en: "Chud Thai with Gown", th: "ชุดไทยกับครุย" },
+      },
+    ],
+  },
+  {
+    id: "bjly",
+    title: { en: "Riverside Graduation Photoshoot", th: "ถ่ายรูปรับปริญญาริมน้ำ" },
+    seoDescription: {
+      en: "Take a photoshoot in graduation occasion, wearing both student attire and graduation gown by the riverside",
+      th: "ถ่ายริมแม่น้ำเนื่องในโอกาสจบการศึกษา มีทั้งแบบชุดนักศึกษาและชุดครุย",
+    },
+    photos: [
+      {
+        id: "bjly1",
+        src: "https://res.cloudinary.com/dkjleico2/image/upload/v1796829011/BJ_and_Ly_%E0%B8%96%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%99%E0%B8%AD%E0%B8%81%E0%B8%A3%E0%B8%AD%E0%B8%9A_22_s98buh.jpg",
+        alt: { en: "Riverside Graduation Photoshoot", th: "ถ่ายรูปรับปริญญาริมน้ำ" },
+        description: { en: "Riverside Graduation Photoshoot", th: "ถ่ายรูปรับปริญญาริมน้ำ" },
+      },
+      {
+        id: "bjly2",
+        src: "https://res.cloudinary.com/dkjleico2/image/upload/v1796829115/BJ_and_Ly_%E0%B8%96%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%99%E0%B8%AD%E0%B8%81%E0%B8%A3%E0%B8%AD%E0%B8%9A_457_pke5zk.jpg",
+        alt: { en: "Riverside Graduation Photoshoot", th: "ถ่ายรูปรับปริญญาริมน้ำ" },
+        description: { en: "Riverside Graduation Photoshoot", th: "ถ่ายรูปรับปริญญาริมน้ำ" },
+      },
+      {
+        id: "bjly3",
+        src: "https://res.cloudinary.com/dkjleico2/image/upload/v1796829023/BJ_and_Ly_%E0%B8%96%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%99%E0%B8%AD%E0%B8%81%E0%B8%A3%E0%B8%AD%E0%B8%9A_23_bsled8.jpg",
+        alt: { en: "Riverside Graduation Photoshoot", th: "ถ่ายรูปรับปริญญาริมน้ำ" },
+        description: { en: "Riverside Graduation Photoshoot", th: "ถ่ายรูปรับปริญญาริมน้ำ" },
+      },
+      {
+        id: "bjly4",
+        src: "https://res.cloudinary.com/dkjleico2/image/upload/v1796829060/BJ_and_Ly_%E0%B8%96%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%99%E0%B8%AD%E0%B8%81%E0%B8%A3%E0%B8%AD%E0%B8%9A_136_yfejci.jpg",
+        alt: { en: "Riverside Graduation Photoshoot", th: "ถ่ายรูปรับปริญญาริมน้ำ" },
+        description: { en: "Riverside Graduation Photoshoot", th: "ถ่ายรูปรับปริญญาริมน้ำ" },
+      },
+      {
+        id: "bjly5",
+        src: "https://res.cloudinary.com/dkjleico2/image/upload/v1796829043/BJ_and_Ly_%E0%B8%96%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%99%E0%B8%AD%E0%B8%81%E0%B8%A3%E0%B8%AD%E0%B8%9A_120_ajyb85.jpg",
+        alt: { en: "Riverside Graduation Photoshoot", th: "ถ่ายรูปรับปริญญาริมน้ำ" },
+        description: { en: "Riverside Graduation Photoshoot", th: "ถ่ายรูปรับปริญญาริมน้ำ" },
+      },
+      {
+        id: "bjly6",
+        src: "https://res.cloudinary.com/dkjleico2/image/upload/v1796829030/BJ_and_Ly_%E0%B8%96%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B8%99%E0%B8%AD%E0%B8%81%E0%B8%A3%E0%B8%AD%E0%B8%9A_111_uvhzpb.jpg",
+        alt: { en: "Riverside Graduation Photoshoot", th: "ถ่ายรูปรับปริญญาริมน้ำ" },
+        description: { en: "Riverside Graduation Photoshoot", th: "ถ่ายรูปรับปริญญาริมน้ำ" },
+      },
+    ],
+  },
+  {
     id: "ferngrad",
     title: { en: "Couple graduation portraits", th: "ชุดภาพรับปริญญาคู่" },
     seoDescription: {
