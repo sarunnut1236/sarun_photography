@@ -46,5 +46,8 @@ next-env.d.ts
 skills-lock.json
 
 bundle.js
-/public/sw.js
-/public/sw.js.map
+
+# Serwist (generated at build)
+public/sw.js
+public/sw.js.map
+public/swe-worker*
